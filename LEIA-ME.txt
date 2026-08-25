@@ -1,0 +1,37 @@
+CIFRAS DE BOLSO — PACOTE PWA PARA SAFARI/IPHONE
+================================================
+
+POR QUE O HTML LOCAL NÃO ABRE NO SAFARI
+---------------------------------------
+O app Arquivos trata o .html como documento local/visualização. No iPhone,
+a ação “Abrir no Safari” normalmente não aparece para esse tipo de arquivo.
+Para instalar na Tela de Início e funcionar como app, o conteúdo precisa ser
+aberto no Safari por um endereço HTTP/HTTPS.
+
+ARQUIVOS DESTE PACOTE
+---------------------
+- index.html: aplicativo completo com as cifras incorporadas
+- manifest.webmanifest: identidade do app
+- sw.js: cache para funcionamento offline
+- icon-180.png, icon-192.png e icon-512.png: ícones
+- .nojekyll: evita processamento desnecessário no GitHub Pages
+
+PUBLICAÇÃO PELO GITHUB PAGES
+----------------------------
+1. Crie um repositório, por exemplo: cifras-de-bolso.
+2. Envie TODOS os arquivos deste pacote para a raiz do repositório.
+3. Abra Settings > Pages.
+4. Em Source, selecione “Deploy from a branch”.
+5. Escolha a branch main e a pasta /(root), depois toque em Save.
+6. Abra o endereço publicado no Safari.
+7. Espere a página abrir completamente pelo menos uma vez com internet.
+8. No Safari, toque em Compartilhar > Adicionar à Tela de Início.
+9. Ative “Abrir como App da Web” e toque em Adicionar.
+10. Teste o modo offline depois da primeira abertura.
+
+ATENÇÃO
+-------
+Um site comum do GitHub Pages fica acessível pela internet. Não publique
+conteúdo que deva permanecer privado ou para o qual você não tenha autorização
+de distribuição. O pacote também pode ser colocado em outro servidor HTTPS
+sob seu controle.
