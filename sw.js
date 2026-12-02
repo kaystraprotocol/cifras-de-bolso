@@ -1,4 +1,4 @@
-const CACHE_NAME = "cifras-de-bolso-v1";
+const CACHE_NAME = "cifras-de-bolso-v1-1";
 const BASE = new URL("./", self.location.href);
 const OFFLINE_URL = new URL("index.html", BASE).href;
 const PRECACHE_URLS = [
@@ -52,9 +52,7 @@ self.addEventListener("fetch", (event) => {
     caches.match(request).then((cached) => {
       if (cached) return cached;
       return fetch(request).then((response) => {
-        if (!response || response.status !== 200 || response.type !== "basic") {
-          return response;
-        }
+        if (!response || response.status !== 200 || response.type !== "basic") return response;
         const copy = response.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
         return response;
