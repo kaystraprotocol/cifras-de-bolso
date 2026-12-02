@@ -1,4 +1,4 @@
-const CACHE_NAME = "cifras-de-bolso-v1-1";
+const CACHE_NAME = "cifras-de-bolso-v1-2";
 const BASE = new URL("./", self.location.href);
 const OFFLINE_URL = new URL("index.html", BASE).href;
 const PRECACHE_URLS = [
@@ -31,7 +31,6 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
-
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
